@@ -1,0 +1,44 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# ===== Secrets & Environment =====
+.env
+!.env.example
+
+# ===== Database =====
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ===== Node =====
+node_modules/
+npm-debug.log*
+
+# ===== Frontend Build =====
+dist/
+build/
+.vite/
+
+# ===== IDEs =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+logs/
+
+# ===== ChromaDB =====
+chroma_db/
